@@ -1,0 +1,158 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "🍔 برجر لحم",
+      "description": "برجر لحم أنجوس مع جبنة شيدر، خس، طماطم، وبصل مقرمش. يقدم مع بطاطس.",
+      "price": 28.99,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500",
+      "category": "main",
+      "categoryName": "أطباق رئيسية",
+      "rating": 4.8,
+      "reviewCount": 234
+    },
+    {
+      "id": "2",
+      "title": "🥩 حنيذ لحم",
+      "description": "لحم غنم بلدي مطهو ببطء مع ميرمية وأوراق الموز ليذوب بالفم، يقدم مع الأرز البسمتي الطويل",
+      "price": 42.99,
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=500",
+      "category": "main",
+      "categoryName": "أطباق رئيسية",
+      "rating": 4.7,
+      "reviewCount": 189
+    },
+    {
+      "id": "3",
+      "title": "🍲 سلتة يمنية",
+      "description": "طبق السلتة الصنعانية الساخن في المدرة مع المرق واللحم المفروم والحلبة المخفوقة الفريش",
+      "price": 15.40,
+      "image": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?w=500",
+      "category": "main",
+      "categoryName": "أطباق رئيسية",
+      "rating": 4.6,
+      "reviewCount": 156
+    },
+    {
+      "id": "4",
+      "title": "🍗 دجاج مشوي",
+      "description": "نصف دجاجة مشوية على الفحم مع بهارات خاصة، يقدم مع أرز وبطاطس",
+      "price": 38.79,
+      "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=500",
+      "category": "main",
+      "categoryName": "أطباق رئيسية",
+      "rating": 4.7,
+      "reviewCount": 203
+    },
+    {
+      "id": "5",
+      "title": "🍟 بطاطس مقلية",
+      "description": "بطاطس مقلية مقرمشة مع صلصة الكاتشب والمايونيز",
+      "price": 12.30,
+      "image": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=500",
+      "category": "snacks",
+      "categoryName": "وجبات خفيفة",
+      "rating": 4.5,
+      "reviewCount": 567
+    },
+    {
+      "id": "6",
+      "title": "🌯 شاورما دجاج",
+      "description": "شاورما عربي بخبز الصاج مع الثومية والبطاطس المقرمشة والمخلل",
+      "price": 10.20,
+      "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=500",
+      "category": "snacks",
+      "categoryName": "وجبات خفيفة",
+      "rating": 4.4,
+      "reviewCount": 189
+    },
+    {
+      "id": "7",
+      "title": "☕️ قهوة عربية",
+      "description": "قهوة عربية أصيلة مع هيل وزعفران، تقدم مع تمر",
+      "price": 11.29,
+      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=500",
+      "category": "drinks",
+      "categoryName": "مشروبات",
+      "rating": 4.9,
+      "reviewCount": 234
+    },
+    {
+      "id": "8",
+      "title": "🧃 عصير برتقال",
+      "description": "عصير برتقال طازج 100%",
+      "price": 9.25,
+      "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=500",
+      "category": "drinks",
+      "categoryName": "مشروبات",
+      "rating": 4.8,
+      "reviewCount": 456
+    },
+    {
+      "id": "9",
+      "title": "🧆 سمبوسة لحم",
+      "description": "رقائق السمبوسة المقرمشة الذهبية محشوة باللحم المفروم البقري والبهارات",
+      "price": 4.50,
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500",
+      "category": "appetizers",
+      "categoryName": "مقبلات",
+      "rating": 4.6,
+      "reviewCount": 412
+    },
+    {
+      "id": "10",
+      "title": "🍰 كنافة",
+      "description": "كنافة نابلسية بالجبنة مع قطر من العسل وفستق حلبي",
+      "price": 21.99,
+      "image": "https://images.unsplash.com/photo-1601835535102-8a3e4a2d0f62?w=500",
+      "category": "desserts",
+      "categoryName": "حلويات",
+      "rating": 4.9,
+      "reviewCount": 567
+    },
+      {
+      "id": "11",
+      "title": "🍕 بيتزا عربي",
+      "description": "بيتزا بالزعتر والجبنة العكاوي والبندورة، مقرمشة ولذيذة",
+      "price": 22.50,
+      "image": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143?w=500",
+      "category": "main",
+      "categoryName": "أطباق رئيسية",
+      "rating": 4.8,
+      "reviewCount": 145
+    },
+    {
+      "id": "12",
+      "title": "🍛 مندي لحم",
+      "description": "لحم الضأن المندي بالأرز البسمتي والبهارات الحضرمية الأصيلة",
+      "price": 48.99,
+      "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500",
+      "category": "main",
+      "categoryName": "أطباق رئيسية",
+      "rating": 4.9,
+      "reviewCount": 278
+    },
+    {
+      "id": "13",
+      "title": "🍤 جمبري مقلي",
+      "description": "جمبري طازج مقلي مع صلصة الثوم والليمون، يقدم مع بطاطس",
+      "price": 35.00,
+      "image": "https://images.unsplash.com/photo-1565680018433-b513d5e5fd47?w=500",
+      "category": "main",
+      "categoryName": "أطباق رئيسية",
+      "rating": 4.7,
+      "reviewCount": 189
+    },
+    {
+      "id": "14",
+      "title": "🥙 فلافل",
+      "description": "طبق فلافل مقرمشة مع حمص، خضار، طحينة، وخبز عربي ساخن",
+      "price": 8.99,
+      "image": "https://images.unsplash.com/photo-1593001874117-7f3b3f4b4e6d?w=500",
+      "category": "snacks",
+      "categoryName": "وجبات خفيفة",
+      "rating": 4.6,
+      "reviewCount": 345
+    }
+  ]
+}
